@@ -6,7 +6,7 @@ _start:
     mov eax, 0x4
     mov ebx, 0x1
     mov ecx, message
-    mov edx, 0xF
+    mov edx, msg_len
     int 0x80
 
     mov eax, 0x1
@@ -15,3 +15,4 @@ _start:
 
 section .data
     message: db "give me a bottle of rum!", 0dh, 0ah
+    msg_len: equ $ - message
