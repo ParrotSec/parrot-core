@@ -50,7 +50,7 @@
     </property>
     <property name="plugin-11" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="codium.desktop"/>
+        <value type="string" value="dev.zed.Zed.desktop"/>
       </property>
     </property>
     <property name="plugin-5" type="string" value="systemload"/>

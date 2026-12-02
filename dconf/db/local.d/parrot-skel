@@ -493,7 +493,7 @@ object-type='launcher'
 panel-right-stick=false
 
 [org/mate/panel/objects/object_11]
-launcher-location='/usr/share/applications/codium.desktop'
+launcher-location='/usr/share/applications/dev.zed.Zed.desktop'
 toplevel-id='top'
 position=326
 object-type='launcher'

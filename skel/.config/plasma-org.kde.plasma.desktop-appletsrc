@@ -205,7 +205,7 @@ DialogHeight=540
 DialogWidth=720
 
 [Containments][73][Applets][76][Configuration][General]
-launchers=applications:systemsettings.desktop,preferred://filemanager,applications:firefox-esr.desktop,applications:org.kde.konsole.desktop,applications:codium.desktop
+launchers=applications:systemsettings.desktop,preferred://filemanager,applications:firefox-esr.desktop,applications:org.kde.konsole.desktop,applications:dev.zed.Zed.desktop
 
 [Containments][73][Applets][77]
 immutability=1

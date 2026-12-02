@@ -1,3 +1,13 @@
+parrot-core (7.5.13) echo; urgency=medium
+
+  * Replace the VSCodium panel launcher with Zed on all desktop flavors:
+    Plasma task manager pin, XFCE panel launcher and whisker menu, MATE
+    panel launcher (parrot-skel and htb dconf profiles).
+  * Remove the user-local VSCodium desktop file from the skel (VSCodium
+    is no longer shipped by Parrot).
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Wed, 02 Dec 2026 12:07:31 +0100
+
 parrot-core (7.5.12) echo; urgency=medium
 
   * fix broken fish aliases 
