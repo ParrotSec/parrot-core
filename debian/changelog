@@ -1,3 +1,9 @@
+parrot-core (7.5.14) echo; urgency=medium
+
+  * Update default hyprland wallpaper.
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Wed, 02 Dec 2026 12:23:23 +0100
+
 parrot-core (7.5.13) echo; urgency=medium
 
   * Replace the VSCodium panel launcher with Zed on all desktop flavors:
