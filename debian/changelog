@@ -1,6 +1,17 @@
+parrot-core (7.5.15) echo; urgency=medium
+
+  * Rebuild package 
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Thu, 03 Dec 2026 00:24:14 +0100
+
 parrot-core (7.5.14) echo; urgency=medium
 
   * Update default hyprland wallpaper.
+  * Point the default Plasma wallpaper at
+    /usr/share/backgrounds/default.jpg (follows the parrot-wallpapers
+    distro default, currently the 4K cyberpunk background) and
+    regenerate the wallpaper picker list from parrot-wallpapers 7.5.0 (4
+    new wallpapers were missing, including the new default).
 
  -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Wed, 02 Dec 2026 12:23:23 +0100
 

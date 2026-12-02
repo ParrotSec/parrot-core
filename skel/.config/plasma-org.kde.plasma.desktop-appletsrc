@@ -1,3 +1,24 @@
+# Parrot default Plasma layout, shipped to fresh users via /etc/skel.
+#
+# PARROT 8.0 MIGRATION NOTE: the intended long-term replacement for this file
+# is the LookAndFeel layout scripting mechanism. A layout script shipped by
+# echo-themes (org.echo.desktop/contents/layouts/org.kde.plasma.desktop-layout.js)
+# would create the panel, desktops and wallpaper config at first login via the
+# documented scripting API (see org.debian.desktop's layout.js for a working
+# example), with runtime-assigned containment IDs, no frozen per-user layout
+# and no /etc/skel dependence - everything else already lives in the system
+# layer (/etc/xdg in parrot-core, contents/defaults here in echo-themes).
+# If adopted: drop this file from the skel, translate the panel widget-by-
+# widget (kicker, spacers, systemmonitor cpu/net/memory, pager, icontasks,
+# margins separator, systemtray, digitalclock, showdesktop), and test with a
+# disposable user account + 'plasma-apply-lookand-feel --layout' before
+# shipping. Verify widget locking (immutability) support in the scripting API.
+#
+# Containment 107 is the desktop (org.kde.plasma.folder, screen 0), 73 is the
+# panel, 7 is the systemtray's internal containment. The IDs are artifacts of
+# the original authoring session: they carry no meaning, but every group that
+# references an ID must stay consistent within this file.
+
 [ActionPlugins][0]
 RightButton;NoModifier=org.kde.contextmenu
 wheel:Vertical;NoModifier=org.kde.switchdesktop
@@ -28,7 +49,7 @@ popups=false
 positions={"1280x800":[]}
 
 [Containments][107][Wallpaper][org.kde.image][General]
-Image=EchoWallpaper
+Image=/usr/share/backgrounds/default.jpg
 
 [Containments][2][Applets][3][Configuration]
 PreloadWeight=92
