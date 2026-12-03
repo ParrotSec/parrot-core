@@ -30,8 +30,6 @@ RightButton;NoModifier=org.kde.contextmenu
 PreloadWeight=42
 
 [Containments][107]
-ItemGeometries-1280x800=
-ItemGeometriesHorizontal=
 activityId=de1987ee-2aac-4be1-b10c-73de3176b9c9
 formfactor=0
 immutability=1
@@ -47,10 +45,10 @@ DialogWidth=720
 [Containments][107][General]
 arrangement=1
 popups=false
-positions={"1280x800":[]}
 
 [Containments][107][Wallpaper][org.kde.image][General]
-Image=EchoWallpaper
+Image=/usr/share/wallpapers/EchoWallpaper/
+SlidePath=/usr/share/wallpapers/
 
 [Containments][2][Applets][3][Configuration]
 PreloadWeight=92
