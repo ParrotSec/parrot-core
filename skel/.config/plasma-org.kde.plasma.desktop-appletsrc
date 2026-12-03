@@ -49,7 +49,7 @@ popups=false
 positions={"1280x800":[]}
 
 [Containments][107][Wallpaper][org.kde.image][General]
-Image=/usr/share/backgrounds/default.jpg
+Image=EchoWallpaper
 
 [Containments][2][Applets][3][Configuration]
 PreloadWeight=92

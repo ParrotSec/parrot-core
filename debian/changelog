@@ -1,3 +1,9 @@
+parrot-core (7.5.16) echo; urgency=medium
+
+  * Restore EchoWallpaper hooks for KDE.
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Thu, 03 Dec 2026 02:48:38 +0100
+
 parrot-core (7.5.15) echo; urgency=medium
 
   * Rebuild package 
