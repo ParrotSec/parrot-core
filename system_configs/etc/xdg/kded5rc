@@ -1,0 +1,49 @@
+# System-wide defaults for kded6 on KF 6.13.0 (Plasma 6.3.6).
+# Despite the daemon's name, this version reads kded5rc for module autoload
+# settings. Users can override these defaults in ~/.config/kded5rc.
+# Keep module settings in sync with kded6rc if upstream switches filenames.
+# Module IDs refer to plugins under /usr/lib/<triplet>/qt6/plugins/kf6/kded/.
+
+# Baloo search (indexer disabled globally via /etc/xdg/baloofilerc)
+[Module-baloosearchmodule]
+autoload=false
+
+# KIO filename search provider backed by Baloo
+[Module-filenamesearchmodule]
+autoload=false
+
+# KDE donation request
+[Module-donationmessage]
+autoload=false
+
+# "Install browser extension" reminder
+[Module-browserintegrationreminder]
+autoload=false
+
+# Plasma welcome wizard
+[Module-kded_plasma-welcome]
+autoload=false
+
+# Only needed if Night Color is enabled
+[Module-colorcorrectlocationupdater]
+autoload=false
+
+# Device accent color sync
+[Module-kameleon]
+autoload=false
+
+# Thunderbolt device management
+[Module-kded_bolt]
+autoload=false
+
+# Encrypted Plasma Vaults
+[Module-plasmavault]
+autoload=false
+
+# Samba share watcher
+[Module-smbwatcher]
+autoload=false
+
+# Removable media automounting
+[Module-device_automounter]
+autoload=false

@@ -1,3 +1,11 @@
+parrot-core (7.5.19) echo; urgency=medium
+
+  * Put KDE daemon module autoload defaults in /etc/xdg/kded5rc, which
+    kded6 in KF 6.13.0 actually reads, so the donation popup and other
+    unwanted modules do not autostart.
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Thu, 03 Dec 2026 20:16:21 +0100
+
 parrot-core (7.5.18) echo; urgency=medium
 
   * manually restore kde wallpaper 

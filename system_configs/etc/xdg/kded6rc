@@ -1,9 +1,8 @@
-# Parrot global KDE daemon defaults.
-# Location: /etc/xdg/kded6rc — system-wide KConfig defaults; users override per-key
-# via ~/.config/kded6rc (System Settings writes there). Modules NOT listed here keep
-# their upstream embedded autoload defaults, so this file only pins what we disable.
-# Module IDs are the kded6 plugin names in /usr/lib/<triplet>/qt6/plugins/kf6/kded/.
-# Verified against plasma-workspace 6.3.6 (Debian 13); review on Plasma major upgrades.
+# Reserved for a future kded6 that reads kded6rc.
+# KF 6.13.0's kded6 actually reads kded5rc, so this file does not disable
+# modules on Debian 13 / Plasma 6.3.6. See /etc/xdg/kded5rc for the active
+# system-wide defaults. Keep the module settings in both files synchronized
+# and check which filename newer KF releases read before changing them.
 
 # Baloo search (indexer disabled globally via /etc/xdg/baloofilerc)
 [Module-baloosearchmodule]
